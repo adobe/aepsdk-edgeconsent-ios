@@ -41,6 +41,7 @@ let package = Package(
     dependencies: [
         .package(url: \"https://github.com/adobe/aepsdk-core-ios.git\", branch: \"ios-27\"),
         .package(url: \"https://github.com/adobe/aepsdk-edge-ios.git\", branch: \"ios-27\"),
+        .package(url: \"https://github.com/adobe/aepsdk-edgeidentity-ios.git\", branch: \"ios-27\"),
         .package(name: \"AEPEdgeConsent\", path: \"../\")
     ],
     targets: [
