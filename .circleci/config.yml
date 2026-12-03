@@ -35,7 +35,7 @@ workflows:
       - build-xcframework-spm-sample-apps:
           requires:
             - validate-code
-      - swift6:
+      - build-swift6:
           requires:
             - validate-code
       - build-min-toolchain:
@@ -181,7 +181,7 @@ jobs:
           name: Build sample apps
           command: make build-sample-apps
 
-  swift6:
+  build-swift6:
     resource_class: m4pro.medium
     macos:
       xcode: 27.0.0
