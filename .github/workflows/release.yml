@@ -26,12 +26,6 @@ on:
         required: true
         default: true
 
-      pod-publish-extensions:
-        description: 'Publish AEPEdgeConsent to Cocoapods.'
-        type: boolean
-        required: true
-        default: true
-
 jobs:
   release:
     permissions:
@@ -40,6 +34,7 @@ jobs:
     with:
       tag: ${{ github.event.inputs.tag }}
       create-github-release: ${{ github.event.inputs.create-github-release == 'true' && 'AEPEdgeConsent' || '' }}
-      pod-publish-extensions: ${{ github.event.inputs.pod-publish-extensions == 'true' && 'AEPEdgeConsent' || '' }}
-      version-validation-paths: AEPEdgeConsent.podspec, AEPEdgeConsent.xcodeproj/project.pbxproj, Sources/ConsentConstants.swift,
+      # CocoaPods distribution was removed; no pods are published.
+      pod-publish-extensions: ''
+      version-validation-paths: AEPEdgeConsent.xcodeproj/project.pbxproj, Sources/ConsentConstants.swift,
     secrets: inherit

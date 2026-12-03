@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1520"
-   version = "1.3">
+   LastUpgradeVersion = "2700"
+   version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
       buildImplicitDependencies = "YES">
@@ -11,13 +11,27 @@
             buildForRunning = "YES"
             buildForProfiling = "NO"
             buildForArchiving = "NO"
-            buildForAnalyzing = "NO">
+            buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "2170716425BB5CDC0052BACE"
+               BlueprintIdentifier = "EA4BB71B61BBAACF7E976992"
                BuildableName = "FunctionalTests.xctest"
                BlueprintName = "FunctionalTests"
-               ReferencedContainer = "container:AEPEdgeConsent.xcodeproj">
+               ReferencedContainer = "container:AEPEdgeConsentSPMTests.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "9D1705ABB3021E57C8B31DBD"
+               BuildableName = "EdgeFunctionalTests.xctest"
+               BlueprintName = "EdgeFunctionalTests"
+               ReferencedContainer = "container:AEPEdgeConsentSPMTests.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -26,16 +40,27 @@
       buildConfiguration = "Debug"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
-      shouldUseLaunchSchemeArgsEnv = "YES">
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      codeCoverageEnabled = "YES">
       <Testables>
          <TestableReference
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "2170716425BB5CDC0052BACE"
+               BlueprintIdentifier = "EA4BB71B61BBAACF7E976992"
                BuildableName = "FunctionalTests.xctest"
                BlueprintName = "FunctionalTests"
-               ReferencedContainer = "container:AEPEdgeConsent.xcodeproj">
+               ReferencedContainer = "container:AEPEdgeConsentSPMTests.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "9D1705ABB3021E57C8B31DBD"
+               BuildableName = "EdgeFunctionalTests.xctest"
+               BlueprintName = "EdgeFunctionalTests"
+               ReferencedContainer = "container:AEPEdgeConsentSPMTests.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -50,9 +75,18 @@
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "EA4BB71B61BBAACF7E976992"
+            BuildableName = "FunctionalTests.xctest"
+            BlueprintName = "FunctionalTests"
+            ReferencedContainer = "container:AEPEdgeConsentSPMTests.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
    </LaunchAction>
    <ProfileAction
-      buildConfiguration = "Release"
+      buildConfiguration = "Debug"
       shouldUseLaunchSchemeArgsEnv = "YES"
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
@@ -60,10 +94,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "2170716425BB5CDC0052BACE"
+            BlueprintIdentifier = "EA4BB71B61BBAACF7E976992"
             BuildableName = "FunctionalTests.xctest"
             BlueprintName = "FunctionalTests"
-            ReferencedContainer = "container:AEPEdgeConsent.xcodeproj">
+            ReferencedContainer = "container:AEPEdgeConsentSPMTests.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>
@@ -71,7 +105,7 @@
       buildConfiguration = "Debug">
    </AnalyzeAction>
    <ArchiveAction
-      buildConfiguration = "Release"
+      buildConfiguration = "Debug"
       revealArchiveInOrganizer = "YES">
    </ArchiveAction>
 </Scheme>
